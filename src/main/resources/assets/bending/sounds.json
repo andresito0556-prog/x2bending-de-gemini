@@ -1,0 +1,50 @@
+{
+ "fire_cast": {
+  "subtitle": "subtitles.bending.fire",
+  "sounds": [
+   "bending:fire_cast"
+  ]
+ },
+ "fire_hit": {
+  "subtitle": "subtitles.bending.fire",
+  "sounds": [
+   "bending:fire_hit"
+  ]
+ },
+ "water_cast": {
+  "subtitle": "subtitles.bending.water",
+  "sounds": [
+   "bending:water_cast"
+  ]
+ },
+ "water_hit": {
+  "subtitle": "subtitles.bending.water",
+  "sounds": [
+   "bending:water_hit"
+  ]
+ },
+ "earth_cast": {
+  "subtitle": "subtitles.bending.earth",
+  "sounds": [
+   "bending:earth_cast"
+  ]
+ },
+ "earth_hit": {
+  "subtitle": "subtitles.bending.earth",
+  "sounds": [
+   "bending:earth_hit"
+  ]
+ },
+ "air_cast": {
+  "subtitle": "subtitles.bending.air",
+  "sounds": [
+   "bending:air_cast"
+  ]
+ },
+ "air_hit": {
+  "subtitle": "subtitles.bending.air",
+  "sounds": [
+   "bending:air_hit"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " A ",
+  "BGB",
+  "BBB"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:amethyst_shard"
+  },
+  "G": {
+   "item": "minecraft:gold_block"
+  },
+  "B": {
+   "item": "minecraft:stone_bricks"
+  }
+ },
+ "result": {
+  "item": "bending:elemental_altar"
+ }
+}
